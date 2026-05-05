@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FAK FILM — Moderní zvukový filmový ateliér 840 m² v Kladně. 15 minut od letiště Praha. Pronájem pro film, reklamu a televizní produkci.">
+    <title>FAK FILM — Filmový Ateliér Kladno</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="nav">
+        <div class="nav__container">
+            <a href="#" class="nav__logo">
+                <span class="nav__logo-fak">FAK</span><span class="nav__logo-film">FILM</span>
+            </a>
+
+            <div class="nav__menu" id="navMenu">
+                <a href="#ateliery" class="nav__link" data-cs="Ateliéry" data-en="Studios">Ateliéry</a>
+                <a href="#zazemi" class="nav__link" data-cs="Zázemí" data-en="Facilities">Zázemí</a>
+                <a href="#pozemek" class="nav__link" data-cs="Pozemek" data-en="Grounds">Pozemek</a>
+                <a href="#dokumentace" class="nav__link" data-cs="Dokumentace" data-en="Documentation">Dokumentace</a>
+                <a href="#kontakt" class="nav__link" data-cs="Kontakt" data-en="Contact">Kontakt</a>
+                <div class="nav__lang">
+                    <button class="nav__lang-btn active" data-lang="cs">CS</button>
+                    <span>/</span>
+                    <button class="nav__lang-btn" data-lang="en">EN</button>
+                </div>
+            </div>
+
+            <button class="nav__toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <div class="hero__grain"></div>
+            <div class="hero__lines"></div>
+        </div>
+
+        <div class="hero__content container">
+            <div class="hero__eyebrow">
+                <span class="hero__eyebrow-line"></span>
+                <span data-cs="Filmový ateliér · Kladno · Česká republika" data-en="Film Studio · Kladno · Czech Republic">Filmový ateliér · Kladno · Česká republika</span>
+            </div>
+
+            <h1 class="hero__title">
+                <span class="hero__title-line" data-cs="PRO VAŠI" data-en="FOR YOUR">PRO VAŠI</span>
+                <span class="hero__title-line hero__title-accent" data-cs="VIZI." data-en="VISION.">VIZI.</span>
+                <span class="hero__title-line" data-cs="NAŠE SCÉNA." data-en="OUR STAGE.">NAŠE SCÉNA.</span>
+            </h1>
+
+            <p class="hero__sub"
+               data-cs="Moderní zvukový filmový ateliér 840 m² v Kladně — 15 minut od letiště Praha. Ideální pro film, reklamu a televizní produkci."
+               data-en="Modern 840 m² sound film studio in Kladno — 15 minutes from Prague Airport. Ideal for film, commercials, and TV production.">
+               Moderní zvukový filmový ateliér 840 m² v Kladně — 15 minut od letiště Praha. Ideální pro film, reklamu a televizní produkci.
+            </p>
+
+            <div class="hero__actions">
+                <a href="#ateliery" class="btn btn--gold" data-cs="Prohlédnout ateliér" data-en="View Studio">Prohlédnout ateliér</a>
+                <a href="#kontakt" class="btn btn--ghost" data-cs="Kontaktovat nás" data-en="Contact Us">Kontaktovat nás</a>
+            </div>
+        </div>
+
+        <div class="hero__stats">
+            <div class="container">
+                <div class="hero__stats-grid">
+                    <div class="hero__stat">
+                        <div class="hero__stat-val"><span>840</span><em>m²</em></div>
+                        <div class="hero__stat-label" data-cs="Zvukový ateliér" data-en="Sound Stage">Zvukový ateliér</div>
+                    </div>
+                    <div class="hero__stat">
+                        <div class="hero__stat-val"><span>20 000</span><em>m²</em></div>
+                        <div class="hero__stat-label" data-cs="Venkovní pozemek" data-en="Outdoor Grounds">Venkovní pozemek</div>
+                    </div>
+                    <div class="hero__stat">
+                        <div class="hero__stat-val"><span>15</span><em>min</em></div>
+                        <div class="hero__stat-label" data-cs="Praha Letiště" data-en="Prague Airport">Praha Letiště</div>
+                    </div>
+                    <div class="hero__stat">
+                        <div class="hero__stat-val"><span>25</span><em>min</em></div>
+                        <div class="hero__stat-label" data-cs="Praha centrum" data-en="Prague Center">Praha centrum</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__scroll-hint">
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+            <div class="marquee__inner">
+                <span>FILMOVÝ ATELIÉR</span>
+                <span class="dot">·</span>
+                <span>840 M²</span>
+                <span class="dot">·</span>
+                <span>KLADNO</span>
+                <span class="dot">·</span>
+                <span>CZECH REPUBLIC</span>
+                <span class="dot">·</span>
+                <span>FILM PRODUCTION</span>
+                <span class="dot">·</span>
+                <span>SOUND STAGE</span>
+                <span class="dot">·</span>
+                <span>FILMOVÝ ATELIÉR</span>
+                <span class="dot">·</span>
+                <span>840 M²</span>
+                <span class="dot">·</span>
+                <span>KLADNO</span>
+                <span class="dot">·</span>
+                <span>CZECH REPUBLIC</span>
+                <span class="dot">·</span>
+                <span>FILM PRODUCTION</span>
+                <span class="dot">·</span>
+                <span>SOUND STAGE</span>
+                <span class="dot">·</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="o-nas">
+        <div class="container">
+            <div class="about__grid">
+                <div class="about__content" data-reveal>
+                    <div class="eyebrow" data-cs="O nás" data-en="About Us">O nás</div>
+                    <h2 class="section-title" data-cs="MÍSTO, KDE SE RODÍ PŘÍBĚHY" data-en="WHERE STORIES ARE BORN">MÍSTO, KDE SE RODÍ PŘÍBĚHY</h2>
+                    <p data-cs="FAK FILM nabízí špičkové zázemí pro filmovou, reklamní a televizní produkci. Náš moderní zvukový ateliér v Kladně kombinuje profesionální vybavení s ideální polohou poblíž Prahy."
+                       data-en="FAK FILM offers top-tier facilities for film, advertising, and television production. Our modern sound studio in Kladno combines professional equipment with an ideal location near Prague.">
+                        FAK FILM nabízí špičkové zázemí pro filmovou, reklamní a televizní produkci. Náš moderní zvukový ateliér v Kladně kombinuje profesionální vybavení s ideální polohou poblíž Prahy.
+                    </p>
+                    <p data-cs="S plochou 840 m² a přilehlým venkovním pozemkem 20 000 m² poskytujeme prostor pro projekty jakékoliv velikosti — od reklamních spotů po celovečerní filmy."
+                       data-en="With 840 m² of studio space and an adjacent 20,000 m² outdoor lot, we provide space for projects of any scale — from commercials to feature films.">
+                        S plochou 840 m² a přilehlým venkovním pozemkem 20 000 m² poskytujeme prostor pro projekty jakékoliv velikosti — od reklamních spotů po celovečerní filmy.
+                    </p>
+                    <a href="#kontakt" class="btn btn--gold" style="margin-top:16px" data-cs="Rezervovat termín" data-en="Book a Date">Rezervovat termín</a>
+                </div>
+                <div class="about__visual" data-reveal>
+                    <div class="about__img about__img--main">
+                        <div class="about__img-inner"></div>
+                    </div>
+                    <div class="about__badge">
+                        <span class="about__badge-num">840</span>
+                        <span class="about__badge-unit">m²</span>
+                        <span class="about__badge-text" data-cs="zvukový ateliér" data-en="sound stage">zvukový ateliér</span>
+                    </div>
+                    <div class="about__img about__img--secondary">
+                        <div class="about__img-inner"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STUDIOS / ATELIÉRY -->
+    <section class="studios" id="ateliery">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <div class="eyebrow" data-cs="Ateliéry" data-en="Studios">Ateliéry</div>
+                <h2 class="section-title" data-cs="VAŠE PRODUKCE ZAČÍNÁ TADY" data-en="YOUR PRODUCTION STARTS HERE">VAŠE PRODUKCE ZAČÍNÁ TADY</h2>
+                <p class="section-sub" data-cs="Plně vybavený zvukový ateliér připravený pro vaši produkci" data-en="Fully equipped sound stage ready for your production">Plně vybavený zvukový ateliér připravený pro vaši produkci</p>
+            </div>
+
+            <div class="studio-feature" data-reveal>
+                <div class="studio-feature__img">
+                    <div class="studio-feature__img-bg"></div>
+                    <div class="studio-feature__label" data-cs="STUDIO A" data-en="STUDIO A">STUDIO A</div>
+                </div>
+                <div class="studio-feature__content">
+                    <div class="studio-feature__tag" data-cs="Hlavní ateliér" data-en="Main Studio">Hlavní ateliér</div>
+                    <div class="studio-feature__size">840<span>m²</span></div>
+                    <h3 data-cs="Zvukový ateliér" data-en="Sound Stage">Zvukový ateliér</h3>
+                    <ul class="studio-feature__list">
+                        <li data-cs="Zvuková izolace profesionální třídy" data-en="Professional-grade sound insulation">Zvuková izolace profesionální třídy</li>
+                        <li data-cs="Výška stropu až 8 m" data-en="Ceiling height up to 8 m">Výška stropu až 8 m</li>
+                        <li data-cs="Elektrická přípojka 3×400V / 200A" data-en="Power connection 3×400V / 200A">Elektrická přípojka 3×400V / 200A</li>
+                        <li data-cs="Klimatizace a vzduchotechnika" data-en="Air conditioning and ventilation">Klimatizace a vzduchotechnika</li>
+                        <li data-cs="Nájezdová rampa pro těžkou techniku" data-en="Drive-in ramp for heavy equipment">Nájezdová rampa pro těžkou techniku</li>
+                        <li data-cs="Chromatická stěna (green screen)" data-en="Chromakey wall (green screen)">Chromatická stěna (green screen)</li>
+                    </ul>
+                    <a href="#kontakt" class="btn btn--gold" data-cs="Rezervovat ateliér" data-en="Book Studio">Rezervovat ateliér</a>
+                </div>
+            </div>
+
+            <div class="studio-specs">
+                <div class="studio-spec" data-reveal>
+                    <div class="studio-spec__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    </div>
+                    <h4 data-cs="Elektřina" data-en="Power">Elektřina</h4>
+                    <p data-cs="Silové přípojky 3×400V / 200A po celém ateliéru" data-en="Power outlets 3×400V / 200A throughout the studio">Silové přípojky 3×400V / 200A po celém ateliéru</p>
+                </div>
+                <div class="studio-spec" data-reveal>
+                    <div class="studio-spec__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+                    </div>
+                    <h4 data-cs="Zvuková izolace" data-en="Sound Isolation">Zvuková izolace</h4>
+                    <p data-cs="Profesionální neprůzvučná stavba bez rušivých vlivů" data-en="Professional soundproof construction without interference">Profesionální neprůzvučná stavba bez rušivých vlivů</p>
+                </div>
+                <div class="studio-spec" data-reveal>
+                    <div class="studio-spec__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8l6-3v14l-6-3"/></svg>
+                    </div>
+                    <h4 data-cs="Výška 8 m" data-en="8 m Height">Výška 8 m</h4>
+                    <p data-cs="Velkorysá světlá výška pro náročné dekorace" data-en="Generous ceiling height for demanding set constructions">Velkorysá světlá výška pro náročné dekorace</p>
+                </div>
+                <div class="studio-spec" data-reveal>
+                    <div class="studio-spec__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                    </div>
+                    <h4 data-cs="Nájezdová rampa" data-en="Drive-in Ramp">Nájezdová rampa</h4>
+                    <p data-cs="Přímý vjezd nákladními vozidly s technikou" data-en="Direct access for trucks with production equipment">Přímý vjezd nákladními vozidly s technikou</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FACILITIES / ZÁZEMÍ -->
+    <section class="facilities" id="zazemi">
+        <div class="facilities__bg"></div>
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <div class="eyebrow" data-cs="Zázemí" data-en="Facilities">Zázemí</div>
+                <h2 class="section-title" data-cs="VŠE, CO PRODUKCE POTŘEBUJE" data-en="EVERYTHING PRODUCTION NEEDS">VŠE, CO PRODUKCE POTŘEBUJE</h2>
+            </div>
+
+            <div class="facility-grid">
+                <div class="facility" data-reveal>
+                    <div class="facility__num">01</div>
+                    <h3 data-cs="Šatny & make-up" data-en="Dressing Rooms & Make-up">Šatny & make-up</h3>
+                    <p data-cs="Prostorné šatny s osvětlenými zrcadly pro herecký soubor a štáb." data-en="Spacious dressing rooms with lit mirrors for cast and crew.">Prostorné šatny s osvětlenými zrcadly pro herecký soubor a štáb.</p>
+                </div>
+                <div class="facility" data-reveal>
+                    <div class="facility__num">02</div>
+                    <h3 data-cs="Kanceláře produkce" data-en="Production Offices">Kanceláře produkce</h3>
+                    <p data-cs="Vybavené kanceláře pro produkční tým s rychlým internetem." data-en="Equipped offices for the production team with fast internet.">Vybavené kanceláře pro produkční tým s rychlým internetem.</p>
+                </div>
+                <div class="facility" data-reveal>
+                    <div class="facility__num">03</div>
+                    <h3 data-cs="Catering & jídelna" data-en="Catering & Dining">Catering & jídelna</h3>
+                    <p data-cs="Zázemí pro catering a relaxaci celého štábu během natáčení." data-en="Catering facilities and rest area for the entire crew during shooting.">Zázemí pro catering a relaxaci celého štábu během natáčení.</p>
+                </div>
+                <div class="facility" data-reveal>
+                    <div class="facility__num">04</div>
+                    <h3 data-cs="Parkoviště" data-en="Parking">Parkoviště</h3>
+                    <p data-cs="Rozsáhlé parkoviště pro osobní i nákladní vozidla produkce." data-en="Extensive parking for personal and freight production vehicles.">Rozsáhlé parkoviště pro osobní i nákladní vozidla produkce.</p>
+                </div>
+                <div class="facility" data-reveal>
+                    <div class="facility__num">05</div>
+                    <h3 data-cs="Sklady" data-en="Storage">Sklady</h3>
+                    <p data-cs="Uzamykatelné sklady pro scénografii a technické vybavení." data-en="Lockable storage for set design and technical equipment.">Uzamykatelné sklady pro scénografii a technické vybavení.</p>
+                </div>
+                <div class="facility" data-reveal>
+                    <div class="facility__num">06</div>
+                    <h3 data-cs="Ostraha 24/7" data-en="24/7 Security">Ostraha 24/7</h3>
+                    <p data-cs="Nepřetržitá ostraha objektu a recepce pro snadnou organizaci vstupu." data-en="Around-the-clock security and reception for easy access management.">Nepřetržitá ostraha objektu a recepce pro snadnou organizaci vstupu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GROUNDS / POZEMEK -->
+    <section class="grounds" id="pozemek">
+        <div class="container">
+            <div class="grounds__grid">
+                <div class="grounds__visual" data-reveal>
+                    <div class="grounds__img"></div>
+                    <div class="grounds__badge">
+                        <div class="grounds__badge-num">20 000</div>
+                        <div class="grounds__badge-unit">m²</div>
+                        <div class="grounds__badge-label" data-cs="venkovní plocha" data-en="outdoor area">venkovní plocha</div>
+                    </div>
+                </div>
+                <div class="grounds__content" data-reveal>
+                    <div class="eyebrow" data-cs="Pozemek" data-en="Grounds">Pozemek</div>
+                    <h2 class="section-title" data-cs="VENKOVNÍ NATÁČENÍ BEZ LIMITŮ" data-en="OUTDOOR SHOOTING WITHOUT LIMITS">VENKOVNÍ NATÁČENÍ BEZ LIMITŮ</h2>
+                    <p data-cs="Přilehlý venkovní pozemek o rozloze 20 000 m² nabízí neomezené možnosti pro exteriérové natáčení. Dostatečný prostor pro výstavbu exteriérových dekorací, parking produkčních vozidel nebo heliport."
+                       data-en="The adjacent 20,000 m² outdoor lot offers unlimited possibilities for exterior shooting. Ample space for building exterior sets, parking production vehicles, or even a helipad.">
+                        Přilehlý venkovní pozemek o rozloze 20 000 m² nabízí neomezené možnosti pro exteriérové natáčení. Dostatečný prostor pro výstavbu exteriérových dekorací, parking produkčních vozidel nebo heliport.
+                    </p>
+                    <div class="grounds__features">
+                        <div class="grounds__feature">
+                            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.5 2l-7.5 7.5-3-3L1.5 8l4.5 4.5 9-9z"/></svg>
+                            <span data-cs="Výstavba exteriérových dekorací" data-en="Exterior Set Construction">Výstavba exteriérových dekorací</span>
+                        </div>
+                        <div class="grounds__feature">
+                            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.5 2l-7.5 7.5-3-3L1.5 8l4.5 4.5 9-9z"/></svg>
+                            <span data-cs="Parking produkčních vozidel" data-en="Production Vehicle Parking">Parking produkčních vozidel</span>
+                        </div>
+                        <div class="grounds__feature">
+                            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.5 2l-7.5 7.5-3-3L1.5 8l4.5 4.5 9-9z"/></svg>
+                            <span data-cs="Přistávací plocha pro vrtulník" data-en="Helicopter Landing Area">Přistávací plocha pro vrtulník</span>
+                        </div>
+                        <div class="grounds__feature">
+                            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M13.5 2l-7.5 7.5-3-3L1.5 8l4.5 4.5 9-9z"/></svg>
+                            <span data-cs="Osvětlení celého areálu" data-en="Full Site Lighting">Osvětlení celého areálu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="location" id="lokace">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <div class="eyebrow" data-cs="Poloha" data-en="Location">Poloha</div>
+                <h2 class="section-title" data-cs="STRATEGICKÁ POLOHA" data-en="STRATEGIC LOCATION">STRATEGICKÁ POLOHA</h2>
+            </div>
+            <div class="location__cards">
+                <div class="location__card" data-reveal>
+                    <div class="location__card-time">15 min</div>
+                    <div class="location__card-place" data-cs="Praha Ruzyně" data-en="Prague Airport">Praha Ruzyně</div>
+                    <div class="location__card-sub" data-cs="Mezinárodní letiště" data-en="International Airport">Mezinárodní letiště</div>
+                </div>
+                <div class="location__card" data-reveal>
+                    <div class="location__card-time">25 min</div>
+                    <div class="location__card-place" data-cs="Praha centrum" data-en="Prague Center">Praha centrum</div>
+                    <div class="location__card-sub" data-cs="Centrum metropole" data-en="City Center">Centrum metropole</div>
+                </div>
+                <div class="location__card" data-reveal>
+                    <div class="location__card-time">5 min</div>
+                    <div class="location__card-place" data-cs="D6 dálnice" data-en="D6 Motorway">D6 dálnice</div>
+                    <div class="location__card-sub" data-cs="Rychlé spojení" data-en="Fast connection">Rychlé spojení</div>
+                </div>
+                <div class="location__card" data-reveal>
+                    <div class="location__card-time">Kladno</div>
+                    <div class="location__card-place" data-cs="Středočeský kraj" data-en="Central Bohemia">Středočeský kraj</div>
+                    <div class="location__card-sub" data-cs="Srdce Čech" data-en="Heart of Bohemia">Srdce Čech</div>
+                </div>
+            </div>
+            <div class="location__map" data-reveal>
+                <div class="location__map-grid"></div>
+                <div class="location__map-pin">
+                    <div class="location__map-dot"></div>
+                    <div class="location__map-ring"></div>
+                    <div class="location__map-ring location__map-ring--2"></div>
+                </div>
+                <div class="location__map-label">FAK FILM · Kladno</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOCUMENTATION -->
+    <section class="docs" id="dokumentace">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <div class="eyebrow" data-cs="Dokumentace" data-en="Documentation">Dokumentace</div>
+                <h2 class="section-title" data-cs="MATERIÁLY KE STAŽENÍ" data-en="MATERIALS FOR DOWNLOAD">MATERIÁLY KE STAŽENÍ</h2>
+            </div>
+            <div class="docs__grid">
+                <a href="#" class="doc" data-reveal>
+                    <div class="doc__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10,9 9,9 8,9"/></svg>
+                    </div>
+                    <div class="doc__body">
+                        <div class="doc__title" data-cs="Technická specifikace ateliéru" data-en="Studio Technical Specification">Technická specifikace ateliéru</div>
+                        <div class="doc__type">PDF</div>
+                    </div>
+                    <div class="doc__arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </a>
+                <a href="#" class="doc" data-reveal>
+                    <div class="doc__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                    </div>
+                    <div class="doc__body">
+                        <div class="doc__title" data-cs="Půdorysy ateliéru" data-en="Studio Floor Plans">Půdorysy ateliéru</div>
+                        <div class="doc__type">PDF</div>
+                    </div>
+                    <div class="doc__arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </a>
+                <a href="#" class="doc" data-reveal>
+                    <div class="doc__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                    </div>
+                    <div class="doc__body">
+                        <div class="doc__title" data-cs="Ceník pronájmu" data-en="Rental Price List">Ceník pronájmu</div>
+                        <div class="doc__type">PDF</div>
+                    </div>
+                    <div class="doc__arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </a>
+                <a href="#" class="doc" data-reveal>
+                    <div class="doc__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <div class="doc__body">
+                        <div class="doc__title" data-cs="Všeobecné podmínky pronájmu" data-en="General Rental Terms">Všeobecné podmínky pronájmu</div>
+                        <div class="doc__type">PDF</div>
+                    </div>
+                    <div class="doc__arrow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <div class="contact__grid">
+                <div class="contact__info" data-reveal>
+                    <div class="eyebrow" data-cs="Kontakt" data-en="Contact">Kontakt</div>
+                    <h2 class="section-title" data-cs="POJĎME NATÁČET" data-en="LET'S SHOOT">POJĎME NATÁČET</h2>
+                    <p data-cs="Kontaktujte nás pro rezervaci termínu, cenovou nabídku nebo prohlídku ateliéru. Rádi vám poradíme s výběrem správného prostoru pro vaši produkci."
+                       data-en="Contact us for booking, a quote, or a studio tour. We'll help you find the right space for your production.">
+                       Kontaktujte nás pro rezervaci termínu, cenovou nabídku nebo prohlídku ateliéru. Rádi vám poradíme s výběrem správného prostoru pro vaši produkci.
+                    </p>
+
+                    <div class="contact__details">
+                        <div class="contact__detail">
+                            <div class="contact__detail-label" data-cs="Adresa" data-en="Address">Adresa</div>
+                            <div class="contact__detail-value">FAK FILM s.r.o.<br>Kladno, Středočeský kraj<br>Česká republika</div>
+                        </div>
+                        <div class="contact__detail">
+                            <div class="contact__detail-label">Email</div>
+                            <div class="contact__detail-value"><a href="mailto:info@fakfilm.cz">info@fakfilm.cz</a></div>
+                        </div>
+                        <div class="contact__detail">
+                            <div class="contact__detail-label">Web</div>
+                            <div class="contact__detail-value"><a href="https://fakfilm.cz">fakfilm.cz</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact__form-wrap" data-reveal>
+                    <form class="contact__form" id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-cs="Jméno" data-en="Name">Jméno</label>
+                                <input type="text" placeholder="Jan Novák" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" placeholder="jan@produkce.cz" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label data-cs="Typ produkce" data-en="Production Type">Typ produkce</label>
+                            <select>
+                                <option value="" data-cs="Vyberte typ..." data-en="Select type...">Vyberte typ...</option>
+                                <option data-cs="Film / seriál" data-en="Film / Series">Film / seriál</option>
+                                <option data-cs="Reklama / spot" data-en="Commercial / Spot">Reklama / spot</option>
+                                <option data-cs="Televizní show" data-en="TV Show">Televizní show</option>
+                                <option data-cs="Hudební video" data-en="Music Video">Hudební video</option>
+                                <option data-cs="Fotografování" data-en="Photography">Fotografování</option>
+                                <option data-cs="Jiné" data-en="Other">Jiné</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-cs="Zpráva" data-en="Message">Zpráva</label>
+                            <textarea placeholder="Řekněte nám o vaší produkci, termínech a potřebách..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--gold btn--full" data-cs="Odeslat zprávu" data-en="Send Message">Odeslat zprávu</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <a href="#" class="footer__logo">
+                    <span class="nav__logo-fak">FAK</span><span class="nav__logo-film">FILM</span>
+                </a>
+                <nav class="footer__nav">
+                    <a href="#ateliery" data-cs="Ateliéry" data-en="Studios">Ateliéry</a>
+                    <a href="#zazemi" data-cs="Zázemí" data-en="Facilities">Zázemí</a>
+                    <a href="#pozemek" data-cs="Pozemek" data-en="Grounds">Pozemek</a>
+                    <a href="#dokumentace" data-cs="Dokumentace" data-en="Documentation">Dokumentace</a>
+                    <a href="#kontakt" data-cs="Kontakt" data-en="Contact">Kontakt</a>
+                </nav>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 FAK FILM s.r.o. <span data-cs="Všechna práva vyhrazena." data-en="All rights reserved.">Všechna práva vyhrazena.</span></p>
+                <p class="footer__sub" data-cs="Filmový ateliér · Kladno · Česká republika" data-en="Film Studio · Kladno · Czech Republic">Filmový ateliér · Kladno · Česká republika</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
