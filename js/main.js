@@ -2,19 +2,20 @@
 
 // ── Language ──────────────────────────────────────────────
 let lang = 'cs';
+const LANGS = ['cs', 'en', 'sk', 'hu', 'de', 'ru'];
 
 function applyLang(l) {
   lang = l;
   document.documentElement.lang = l;
 
   document.querySelectorAll('[data-cs]').forEach(el => {
-    el.textContent = l === 'cs' ? el.dataset.cs : el.dataset.en;
+    el.textContent = el.dataset[l] ?? el.dataset.en ?? el.dataset.cs;
   });
   document.querySelectorAll('input[data-cs], textarea[data-cs]').forEach(el => {
-    el.placeholder = l === 'cs' ? el.dataset.cs : el.dataset.en;
+    el.placeholder = el.dataset[l] ?? el.dataset.en ?? el.dataset.cs;
   });
   document.querySelectorAll('select option[data-cs]').forEach(opt => {
-    opt.textContent = l === 'cs' ? opt.dataset.cs : opt.dataset.en;
+    opt.textContent = opt.dataset[l] ?? opt.dataset.en ?? opt.dataset.cs;
   });
   document.querySelectorAll('.nav__lang-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lang === l);
@@ -69,7 +70,6 @@ const revealObs = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 
-// Stagger items inside grids
 const gridObs = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (!entry.isIntersecting) return;
@@ -85,14 +85,13 @@ const gridObs = new IntersectionObserver((entries) => {
 }, { threshold: 0.05 });
 
 document.querySelectorAll('[data-reveal]').forEach(el => revealObs.observe(el));
-
 document.querySelectorAll(
-  '.studio-specs, .facility-grid, .location__cards, .docs__grid, .grounds__features'
+  '.studio-specs, .facility-grid, .location__cards, .docs__grid, .grounds__features, .about__grid, .grounds__grid, .contact__grid'
 ).forEach(grid => gridObs.observe(grid));
 
 // ── Active nav link ───────────────────────────────────────
-const sections  = document.querySelectorAll('section[id]');
-const navLinks  = document.querySelectorAll('.nav__link');
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav__link');
 
 window.addEventListener('scroll', () => {
   const pos = window.scrollY + nav.offsetHeight + 60;
@@ -105,27 +104,58 @@ window.addEventListener('scroll', () => {
   });
 }, { passive: true });
 
-// ── Contact form ──────────────────────────────────────────
+// ── Contact form (Formspree) ──────────────────────────────
+const FORMSPREE_ID = 'YOUR_FORM_ID';
 const form = document.getElementById('contactForm');
 if (form) {
-  form.addEventListener('submit', e => {
+  form.addEventListener('submit', async e => {
     e.preventDefault();
     const btn = form.querySelector('[type="submit"]');
     const origText = btn.textContent;
 
     btn.disabled = true;
-    btn.textContent = lang === 'cs' ? 'Odesílám...' : 'Sending...';
+    const sendingText = { cs:'Odesílám…', en:'Sending…', sk:'Odosielam…', hu:'Küldés…', de:'Sende…', ru:'Отправка…' };
+    btn.textContent = sendingText[lang] ?? sendingText.en;
+
+    const data = new FormData(form);
+    const subjectMap = {
+      cs: `Poptávka pronájmu — ${data.get('name')}`,
+      en: `Studio Rental Inquiry — ${data.get('name')}`,
+      sk: `Dopyt prenájmu — ${data.get('name')}`,
+      hu: `Bérleti érdeklődés — ${data.get('name')}`,
+      de: `Mietanfrage — ${data.get('name')}`,
+      ru: `Запрос аренды — ${data.get('name')}`
+    };
+    data.append('_subject', subjectMap[lang] ?? subjectMap.en);
+
+    try {
+      const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+        method: 'POST', body: data, headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        const okText = { cs:'✓ Zpráva odeslána', en:'✓ Message Sent', sk:'✓ Správa odoslaná', hu:'✓ Üzenet elküldve', de:'✓ Nachricht gesendet', ru:'✓ Сообщение отправлено' };
+        btn.textContent = okText[lang] ?? okText.en;
+        btn.style.background = '#2e6b2e';
+        form.reset();
+      } else { throw new Error('server'); }
+    } catch {
+      const name    = data.get('name') || '';
+      const email   = data.get('email') || '';
+      const type    = data.get('type') || '';
+      const message = data.get('message') || '';
+      const subject = encodeURIComponent(subjectMap[lang] ?? subjectMap.en);
+      const body    = encodeURIComponent(`Jméno/Name: ${name}\nEmail: ${email}\nTyp: ${type}\n\n${message}`);
+      window.location.href = `mailto:info@fakfilm.cz?subject=${subject}&body=${body}`;
+      const openText = { cs:'✓ Otevírám e-mail…', en:'✓ Opening email…', sk:'✓ Otváram e-mail…', hu:'✓ E-mail megnyitása…', de:'✓ E-Mail öffnen…', ru:'✓ Открываю почту…' };
+      btn.textContent = openText[lang] ?? openText.en;
+      btn.style.background = '#2e6b2e';
+    }
 
     setTimeout(() => {
-      btn.textContent = lang === 'cs' ? '✓ Zpráva odeslána' : '✓ Message Sent';
-      btn.style.background = '#2e6b2e';
-      form.reset();
-      setTimeout(() => {
-        btn.disabled = false;
-        btn.style.background = '';
-        btn.textContent = origText;
-      }, 3500);
-    }, 1400);
+      btn.disabled = false;
+      btn.style.background = '';
+      btn.textContent = origText;
+    }, 3500);
   });
 }
 
